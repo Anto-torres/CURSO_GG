@@ -1,0 +1,34 @@
+PLANIFICACIÓN BÁSICA - DULCE AROMA
+
+Tema: Sitio web para una cafetería.
+Público objetivo: habitantes y visitantes de Juli que desean conocer la carta,
+promociones, información y medios de contacto de la cafetería.
+
+Objetivo general:
+Diseñar un sitio web organizado, atractivo y adaptable para presentar los productos,
+promociones, información institucional y formulario de reservas de Dulce Aroma.
+
+Mapa del sitio:
+Inicio
+├── Menú
+├── Promociones
+├── Nosotros
+└── Contacto y reservas
+
+Wireframe general:
+1. Encabezado: logotipo y menú de navegación.
+2. Banner principal o título de página.
+3. Contenido principal: tarjetas, texto, fotografías o formulario.
+4. Pie de página: enlaces y datos del proyecto.
+
+Colores: azul oscuro, celeste, crema y dorado.
+Tipografías: Playfair Display para títulos y DM Sans para textos.
+Maquetación: Flexbox para navegación y distribución; CSS Grid para tarjetas;
+media queries para adaptar el diseño a móvil, tableta y ordenador.
+
+Páginas:
+- index.html
+- menu.html
+- promociones.html
+- nosotros.html
+- contacto.html
